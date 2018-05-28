@@ -1,4 +1,4 @@
-Use "npm i tssmenu-lib" to install this menu.
+## Use "npm i tssmenu-lib" to install this menu.
 
 After installing import the below modules.
 import { MenubarModule } from 'primeng/menubar';
