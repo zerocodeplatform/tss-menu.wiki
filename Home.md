@@ -1,8 +1,8 @@
 ## Use "npm i tssmenu-lib" to install this menu.
 
 After installing import the below modules.
-# import { MenubarModule } from 'primeng/menubar';
-# import { ImgLibModule } from 'tss-img-lib';
+###  import { MenubarModule } from 'primeng/menubar';
+###  import { ImgLibModule } from 'tss-img-lib';
 
 Use this selector in html:#  `<lib-menu-lib [options]="options"></lib-menu-lib>`
 
