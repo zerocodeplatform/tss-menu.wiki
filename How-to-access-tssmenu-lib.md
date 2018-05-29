@@ -20,6 +20,13 @@ after importing:
 **`options : MenuInterface;`**
 ***
 
+Add the below styles in angular.json file under styles list:
+***
+`"./node_modules/font-awesome/css/font-awesome.min.css",`
+`"./node_modules/primeng/resources/primeng.min.css",`
+`"./node_modules/primeng/resources/themes/omega/theme.css"`
+***
+
 Use this selector in html:
 ***
 **`<lib-menu-lib [options]="options"></lib-menu-lib>`**
