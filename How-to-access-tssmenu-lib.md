@@ -1,3 +1,7 @@
+
+To get hands on the code before installing, [Click here.](https://github.com/zerocodeplatform/tss-menu/wiki/View-functionality-and-access.)
+
+
 Use **`npm i tssmenu-lib`** to install this menu.
 
 If your project does not consists primeng installed, install it using below command
@@ -53,3 +57,4 @@ variable `options` consists of : `items` and `styling`.
         `},`        `
     `]`
 `}`
+
