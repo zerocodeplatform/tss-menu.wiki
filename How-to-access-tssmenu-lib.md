@@ -1,13 +1,24 @@
-### Use **`npm i tssmenu-lib`** to install this menu.
+Use **`npm i tssmenu-lib`** to install this menu.
 
- After installing import the below modules.
+If your project does not consists primeng installed, install it using below command
 ***
-###  `import { MenubarModule } from 'primeng/menubar';`
-###  `import { ImgLibModule } from 'tss-img-lib';`
+`npm i primeng`
 ***
+
+ After installing import the below modules, in app-module.ts or any module file you are accessing it in.
+***
+import { MenuLibModule } from 'tssmenu-lib';
+***
+Under component import 'MenuInterface' and create variable options of this interface type.
+***
+`import { MenuInterface } from 'tssmenu-lib/menu-interface';`
+after importing:
+`options : MenuInterface;`
+***
+
 Use this selector in html:#  
 ***
-### `<lib-menu-lib [options]="options"></lib-menu-lib>`
+`<lib-menu-lib [options]="options"></lib-menu-lib>`
 ***
 
 variable `options` consists of : `items` and `styling`.
