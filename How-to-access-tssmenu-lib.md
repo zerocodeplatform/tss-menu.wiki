@@ -4,7 +4,7 @@ To get hands on the code before installing, [Click here.](https://github.com/zer
 
 Use **`npm i tssmenu-lib`** to install this menu.
 
-If your project does not consists primeng installed, install it using below command
+If your project does not contains `primeng` installed, install it using below command
 ***
 **`npm i primeng`**
 ***
