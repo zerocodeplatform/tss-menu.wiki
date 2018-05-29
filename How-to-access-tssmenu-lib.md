@@ -16,7 +16,7 @@ after importing:
 **`options : MenuInterface;`**
 ***
 
-Use this selector in html:#  
+Use this selector in html:
 ***
 **`<lib-menu-lib [options]="options"></lib-menu-lib>`**
 ***
